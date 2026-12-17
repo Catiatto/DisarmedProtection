@@ -3,7 +3,6 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-
 using System.ComponentModel;
 
 using MapGeneration;
@@ -71,8 +70,8 @@ namespace DisarmedProtection
         [Description("Hint a player will receive, if releasing fails.")]
         public string ReleaseFailMessage { get; set; } = "You can't release any player you haven't disarmed.";
 
-        [Description("Should SCP-3114 be protected, if protection applies to disguised role?")]
-        public bool DisguiseProtection { get; set; } = false;
+        [Description("Should SCP-953 (without glowing eyes) and SCP-3114 be protected, if protection applies to their disguised role?")]
+        public bool DisguiseProtection { get; set; } = true;
 
         [Description("Should protection apply on servers with Friendly Fire enabled?")]
         public bool ProtectionOnFf { get; set; } = false;
